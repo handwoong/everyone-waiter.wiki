@@ -1,6 +1,3 @@
 ## 모두의 웨이터
 
-### 릴리즈 노트
-- [V1.0.1](https://github.com/Handwoong/everyone-waiter/wiki/Release#101)
-- [V1.0.2](https://github.com/Handwoong/everyone-waiter/wiki/Release#v102)
-### 기능 소개
+매장의 웨이팅을 관리하고 손님이 테이블에서 태블릿을 통해 메뉴를 주문하고 카운터에서 주문/결제를 관리할 수 있는 서비스입니다.
