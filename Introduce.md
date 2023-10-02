@@ -330,3 +330,29 @@ POS
 <img width="1191" alt="image" src="https://github.com/Handwoong/everyone-waiter/assets/95131477/b3647e3c-68f0-475b-9e42-08efeef9ecc2"><br/>
 <br/>
 </details>
+
+## 결제
+
+**매장이 등록되어 있어야합니다.**<br>
+
+<details>
+<summary>
+결제 내역
+</summary>
+<br/>
+- <b>태블릿에 카드 리더기 및 영수증 프린터 연결이 필요합니다.</b><br/>
+- <b>연결 문의 : handwoong@gmail.com</b><br/>
+<br/>
+1. 홈 화면에서 <b>테이블 오더</b>를 클릭합니다.<br/>
+<br/>
+2. 등록되어 있는 매장 정보 옆 <b>POS</b>를 클릭합니다.<br/>
+<br/>
+<img width="1173" alt="image" src="https://github.com/Handwoong/everyone-waiter/assets/95131477/a76f0be8-ea13-40ff-a2a9-5f25fd5cd665">
+<br/>
+<br/>
+3. 맨 우측 상단 $ 카드 아이콘을 클릭합니다.<br/>
+<br/>
+<img width="1175" alt="image" src="https://github.com/Handwoong/everyone-waiter/assets/95131477/f71cd078-9c2a-49c2-b932-ed958e2966ca"><br/>
+<br/>
+4. 결제 내역 확인 및 영수증 재출력, 결제 취소, 재결제가 가능합니다.
+</details>
